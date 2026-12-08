@@ -4,7 +4,7 @@
     "impuestoElectrico": 0.0511,
     "alquilerContador": 0.024688,
     "bonoSocial": 0,
-    "actualizadoEn": "2026-12-03"
+    "actualizadoEn": "2026-12-07"
   },
   "tarifas": [
     {
@@ -56,7 +56,7 @@
     {
       "comercializadora": "VISALIA",
       "detalles": {
-        "nombreTarifa": "PAN AHORRO 3 MESES",
+        "nombreTarifa": "PLAN AHORRO 3 MESES",
         "permanencia": "NO",
         "potenciaMaxima": 15,
         "mantenimientoPrecio": 12,
@@ -365,12 +365,12 @@
         "periodos": 0.086419,
         "energiaPunta": 30.82,
         "energiaLlana": 3,
-        "energiaValle": 0.269,
-        "compensacionExcedentes": "0.19999999999999998",
-        "tipoCompensacionExcedentes": "0.182",
+        "energiaValle": 0.2717,
+        "compensacionExcedentes": "0.2027",
+        "tipoCompensacionExcedentes": "0.1847",
         "ultimoCambio": null,
         "notaImportante": "no",
-        "nota": "46357",
+        "nota": "46363",
         "incluyeBonoSocial": true,
         "descuento": null
       }
