@@ -4,7 +4,7 @@
     "impuestoElectrico": 0.0511,
     "alquilerContador": 0.024688,
     "bonoSocial": 0,
-    "actualizadoEn": "2026-12-07"
+    "actualizadoEn": "2026-12-09"
   },
   "tarifas": [
     {
@@ -150,7 +150,7 @@
       "detalles": {
         "nombreTarifa": "FÁCIL PLUS 36 MESES",
         "permanencia": "NO",
-        "potenciaMaxima": 5,
+        "potenciaMaxima": 15,
         "mantenimientoPrecio": 36,
         "paraEmpresas": "0",
         "potenciaPunta": null,
@@ -365,12 +365,12 @@
         "periodos": 0.086419,
         "energiaPunta": 30.82,
         "energiaLlana": 3,
-        "energiaValle": 0.2717,
-        "compensacionExcedentes": "0.2027",
-        "tipoCompensacionExcedentes": "0.1847",
+        "energiaValle": 0.2731,
+        "compensacionExcedentes": "0.20409999999999998",
+        "tipoCompensacionExcedentes": "0.1861",
         "ultimoCambio": null,
         "notaImportante": "no",
-        "nota": "46363",
+        "nota": "46365",
         "incluyeBonoSocial": true,
         "descuento": null
       }
